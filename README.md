@@ -1,23 +1,25 @@
-<div align="center">
-  <h1>Yuvraj’s project portfolio</h1>
-  <p><strong>SOC automation, defensive security tooling, and applied software</strong></p>
-  <p><a href="https://github.com/Yuvraj-26-k">GitHub profile</a> · <a href="https://github.com/Yuvraj-26-k/phish">Latest project: phish</a></p>
-</div>
+# Yuvraj Singh’s security portfolio
 
-[Featured work](#featured-work) · [Security tools](#security-tools) · [Applied software](#applied-software) · [Practice and research](#practice-and-research)
+**SOC triage · Network visibility · Digital forensics · Security research**
+
+I’m a B.Tech CSE student specializing in AI/ML. These projects follow the analyst
+workflow from suspicious activity to evidence and a written report.
+
+[GitHub profile](https://github.com/Yuvraj-26-k) · [Featured work](#featured-work) · [Security utilities](#security-utilities) · [Research notes](#research-notes)
 
 ## Featured work
 
-| Project | What it demonstrates |
-| --- | --- |
-| [**phish**](https://github.com/Yuvraj-26-k/phish) | Cross-platform SOC triage from email and endpoint signals to prioritized local cases. Includes a JSON workflow, security regression tests, and an OWASP control mapping. |
-| [**Security Operation Center**](https://github.com/Yuvraj-26-k/Security-Operation-Center) | React and FastAPI prototype for visualizing Windows Sysmon events and exploring detection workflows. |
-| [**Sentinel-AI**](https://github.com/Yuvraj-26-k/Sentinel-AI) | Python network and service inventory utilities with optional AI explanations. |
-| [**ClearSkies**](https://github.com/Yuvraj-26-k/promptwars) | A clean-air planning assistant for families and communities coping with winter smog. |
+| Analyst task | Project | What to explore |
+| --- | --- | --- |
+| Triage an alert | [phish](https://github.com/Yuvraj-26-k/phish) | Review a sample email offline and follow a simulated endpoint event into a local case. |
+| Review endpoint telemetry | [SentinelSOC](https://github.com/Yuvraj-26-k/Security-Operation-Center) | Explore Windows Sysmon events, detection alerts, and read-only triage briefs. |
+| Understand network exposure | [Sentinel-AI](https://github.com/Yuvraj-26-k/Sentinel-AI) | Review network monitoring and service evidence, with optional AI explanations. |
+| Document file evidence | [Security Evidence Collector](https://github.com/Yuvraj-26-k/security-evidence-collector) | Inventory local files by metadata, read supported embedded tags, and export JSON reports. |
+| Write up findings | [Cybersecurity Field Notes](https://github.com/Yuvraj-26-k/cybersecurity-field-notes) | Use lab study indexes and report templates to document evidence and conclusions. |
 
 ### Start with phish
 
-The offline demo reviews a sample email and traces a simulated endpoint event through the workflow.
+The bundled offline demo uses a sample email and a simulated endpoint event.
 
 ```bash
 git clone https://github.com/Yuvraj-26-k/phish.git
@@ -26,29 +28,23 @@ bash ./phish email examples/demo.eml --offline
 bash ./phish workflow simulate sysmon_tampering
 ```
 
-The [phish setup guide](https://github.com/Yuvraj-26-k/phish/blob/main/docs/setup.md) covers Linux, PowerShell, and background monitoring.
+The [phish setup guide](https://github.com/Yuvraj-26-k/phish/blob/main/docs/setup.md)
+covers Linux, PowerShell, and background monitoring.
 
-## Security tools
+## Security utilities
 
-| Project | Focus |
-| --- | --- |
-| [soc-log-analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) | Text-log summaries and candidate indicators for manual triage |
-| [security-evidence-collector](https://github.com/Yuvraj-26-k/security-evidence-collector) | File metadata inventory and plain-text reporting for DFIR practice |
-| [app-lens](https://github.com/Yuvraj-26-k/app-lens) | Bash-based static inspection of desktop executable metadata |
-| [site-advisory-check](https://github.com/Yuvraj-26-k/site-advisory-check) | Passive website software inventory and matching against NVD advisories |
+- [SOC Log Analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) · Text-log summaries and candidate indicators for manual triage.
+- [App Lens](https://github.com/Yuvraj-26-k/app-lens) · Static inspection of desktop executable metadata and sections.
+- [Site Advisory Check](https://github.com/Yuvraj-26-k/site-advisory-check) · Passive website software inventory and NVD advisory matching.
+- [Hash Generator](https://github.com/Yuvraj-26-k/Hash-Generator) · A Python exercise in text digests and reporting.
+- [StarPass](https://github.com/Yuvraj-26-k/Starpass) · A Python exercise in password generation and composition checks.
+
+## Research notes
+
+- [Bug bounty notes](https://github.com/Yuvraj-26-k/Bug-bounty-notes-) · Introductory notes on responsible research and disclosure.
+- [SQL injection notes](https://github.com/Yuvraj-26-k/SQL-injection-notes) · Database security concepts, prevention, and technical review.
 
 ## Applied software
 
-| Project | Focus |
-| --- | --- |
-| [SHEild](https://github.com/Yuvraj-26-k/SHEild) | Public-safety prototype with maps, historical data sources, and local reporting workflows |
-
-## Practice and research
-
-| Project | Focus |
-| --- | --- |
-| [cybersecurity-field-notes](https://github.com/Yuvraj-26-k/cybersecurity-field-notes) | Study indexes, authorized-lab methodology, and reporting templates |
-| [Bug-bounty-notes-](https://github.com/Yuvraj-26-k/Bug-bounty-notes-) | Introductory notes on responsible bug-bounty research and disclosure |
-| [SQL-injection-notes](https://github.com/Yuvraj-26-k/SQL-injection-notes) | Study notes on the vulnerability class, defensive concepts, and technical review |
-| [Hash-Generator](https://github.com/Yuvraj-26-k/Hash-Generator) | Python exercise in text digests and reporting |
-| [Starpass](https://github.com/Yuvraj-26-k/Starpass) | Python exercise in password generation and composition checks |
+- [ClearSkies](https://github.com/Yuvraj-26-k/promptwars) · A clean-air planning assistant for families and communities coping with winter smog.
+- [SHEild](https://github.com/Yuvraj-26-k/SHEild) · A public-safety prototype with maps, historical data sources, and local reporting workflows.
