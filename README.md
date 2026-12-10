@@ -9,13 +9,14 @@ workflow from suspicious activity to evidence and a written report.
 
 ## Featured work
 
-| Analyst task | Project | What to explore |
-| --- | --- | --- |
-| Triage an alert | [phish](https://github.com/Yuvraj-26-k/phish) | Review a sample email offline and follow a simulated endpoint event into a local case. |
-| Review endpoint telemetry | [SentinelSOC](https://github.com/Yuvraj-26-k/Security-Operation-Center) | Explore Windows Sysmon events, detection alerts, and read-only triage briefs. |
-| Understand network exposure | [Sentinel-AI](https://github.com/Yuvraj-26-k/Sentinel-AI) | Review network monitoring and service evidence, with optional AI explanations. |
-| Document file evidence | [Security Evidence Collector](https://github.com/Yuvraj-26-k/security-evidence-collector) | Inventory local files by metadata, read supported embedded tags, and export JSON reports. |
-| Write up findings | [Cybersecurity Field Notes](https://github.com/Yuvraj-26-k/cybersecurity-field-notes) | Use lab study indexes and report templates to document evidence and conclusions. |
+<p align="center">
+  <a href="https://github.com/Yuvraj-26-k/phish"><img width="328" src="https://raw.githubusercontent.com/Yuvraj-26-k/Yuvraj-26-k/main/assets/case-phish.svg" alt="Phish Triage — offline email analysis and endpoint case triage"></a>
+  <a href="https://github.com/Yuvraj-26-k/Security-Operation-Center"><img width="328" src="https://raw.githubusercontent.com/Yuvraj-26-k/Yuvraj-26-k/main/assets/case-soc.svg" alt="SentinelSOC — Windows Sysmon events and analyst alert triage"></a>
+  <a href="https://github.com/Yuvraj-26-k/security-evidence-collector"><img width="328" src="https://raw.githubusercontent.com/Yuvraj-26-k/Yuvraj-26-k/main/assets/case-evidence.svg" alt="Security Evidence Collector — local file metadata, ExifTool tags, hashes, and reports"></a>
+  <a href="https://github.com/Yuvraj-26-k/Sentinel-AI"><img width="328" src="https://raw.githubusercontent.com/Yuvraj-26-k/Yuvraj-26-k/main/assets/case-network.svg" alt="Sentinel-AI — Python network monitoring and service evidence"></a>
+  <a href="https://github.com/Yuvraj-26-k/soc-log-analyzer"><img width="328" src="https://raw.githubusercontent.com/Yuvraj-26-k/Yuvraj-26-k/main/assets/case-logs.svg" alt="SOC Log Analyzer — text-log summaries and candidate indicators"></a>
+  <a href="https://github.com/Yuvraj-26-k/cybersecurity-field-notes"><img width="328" src="https://raw.githubusercontent.com/Yuvraj-26-k/Yuvraj-26-k/main/assets/case-notes.svg" alt="Cybersecurity Field Notes — authorized labs and investigation report templates"></a>
+</p>
 
 ### Start with phish
 
@@ -33,7 +34,6 @@ covers Linux, PowerShell, and background monitoring.
 
 ## Security utilities
 
-- [SOC Log Analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) · Text-log summaries and candidate indicators for manual triage.
 - [App Lens](https://github.com/Yuvraj-26-k/app-lens) · Static inspection of desktop executable metadata and sections.
 - [Site Advisory Check](https://github.com/Yuvraj-26-k/site-advisory-check) · Passive website software inventory and NVD advisory matching.
 - [Hash Generator](https://github.com/Yuvraj-26-k/Hash-Generator) · A Python exercise in text digests and reporting.
